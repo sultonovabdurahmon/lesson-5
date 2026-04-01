@@ -1,0 +1,22 @@
+body {
+    background-color: aliceblue;
+}
+
+.yak {
+    color: green;
+}
+
+.du {
+    color: red;
+}
+
+.se {
+    font-size: 15px;
+    color: blue;
+}
+
+.chor {
+    font-size: 10px;
+    color: yellow;
+    text-decoration: none;
+}

@@ -13,14 +13,14 @@ body {
     font-size: 18px;
 }
 
+
 .index{
     width: 400px;
-    height: 150px;
-    background-color: blue;
+    height: 120px;
+    background-color: #7062C4;
     border-radius: 10px;
     margin: 0 auto;
-    padding: 50px 10px 10px 50px;
-    
+    padding: 20px;
 }
 
 .text1{
@@ -30,31 +30,23 @@ body {
 }
 
 .text2{
-    width: 280px;
-    height: 280px;
-    font-size: 20px;
+    font-size: 15px;
     color:white;
 }
 
-.menu1{
+.menu{
     width: 100px;
-    height: 50px;
-    background-color: blueviolet;
+    height: 100px;
+    background-color: #5046E5;
     color: white;
     border-radius: 5px;
-    line-height: 50px;
-    text-align: center;
-    font-size: 18px;
-    margin-left: -10px;
-    margin-top: -240px;
-}
-
-.menu1 {
-    display: block;
+    line-height: 70px;
+    padding: 8px;
+    font-size: 15px;
     text-decoration: none;
 }
 
-.menu1:hover {
+.menu:hover {
     background-color: rgb(218, 218, 218);
-    color: black;
+    color: #5046E5;
 }
